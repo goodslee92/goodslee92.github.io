@@ -32,7 +32,27 @@ about_content: | # this will include new lines to allow paragraphs
   <mark>생년월일</mark>: 1992-11-20 <br>
   <mark>연락처</mark>: 010-3021-4520 <br>
   <mark>주소</mark>: 서울시 동작구 상도로54길 54 <br>
-  <mark>경력</mark>: 8년 10개월
+  <mark>경력</mark>: <span id="career-duration">계산 중...</span>
+  <script>
+  (function () {
+    var startDate = new Date(2016, 6, 4); // 2016년 7월 4일 (월은 0부터 시작)
+    var today = new Date();
+    var totalMonths = (today.getFullYear() - startDate.getFullYear()) * 12
+      + (today.getMonth() - startDate.getMonth());
+
+    if (today.getDate() < startDate.getDate()) {
+      totalMonths--;
+    }
+
+    var years = Math.floor(totalMonths / 12);
+    var months = totalMonths % 12;
+    var output = document.getElementById("career-duration");
+
+    if (output) {
+      output.textContent = years + "년 " + months + "개월";
+    }
+  })();
+  </script>
   
   웹 시스템 개발 및 안드로이드 앱 개발, 운영 경험을 가진 Application Architect이자, 사업 및 프로젝트 관리 경험이 풍부한 PMO입니다.
   다양한 회사에서 팀워크와 리더십 역량을 강화해왔으며, 특히 일본 도쿄에서 7년간 금융, 보험, 연금, 전력, 통신, 유통 분야 등 다양한 산업에서 글로벌 경험을 쌓으며 새로운 기술과 트렌드에 도전했습니다. 

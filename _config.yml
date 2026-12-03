@@ -289,8 +289,8 @@ content:
         description: |
           - <mark>IDE</mark> : IntelliJ, Eclipse, Android Studio, VsCode, IBM WebSphere Studio Application Developer, Embarcadero RAD Studio
           - <mark>형상관리</mark> : AWS, Jenkins, Git, Github, SVN, SourceTree
-          - <mark>협업툴</mark> : Jira, Confluence, Teams, Slack, Dooray, Flow, Redmine, ServiceNow, SalesForce
-          - <mark>기타</mark> : Jex, Jsp, Jquery, HTML/CSS, Spring, Dia, Struts2, JPA, Dagger, Hilt, DataBinding, Coroutine, Appium, AxBoot
+          - <mark>협업툴</mark> : Jira, Confluence, Teams, Slack, Dooray, Flow, Redmine
+          - <mark>기타</mark> : Jex, Node.js, Jsp, Spring , Jquery, HTML/CSS, Dia, Struts2, JPA, Dagger, Hilt, DataBinding, Coroutine, Appium, AxBoot
 
   - title: Education # Title for the section
     layout: list # Type of content section (list/text)

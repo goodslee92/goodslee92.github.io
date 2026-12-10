@@ -7,7 +7,7 @@ version: 2
 
 # Personal info
 name: 이 재화
-title: PM, PMO, Senior BackEnd Developer
+title: PM, PMO, Senior Front/BackEnd Developer
 email: leejh3810@gmail.com
 website: https://github.com/goodslee92
 
@@ -57,8 +57,11 @@ content:
         quote: >
           금리인하 자동신청 공공 마이데이터 연동 개발
         description: | # this will include new lines to allow paragraphs
-          <br><mark>개요</mark><br>
-          공공 마이데이터 이용동의 및 토큰 발급/폐기 API 연동 개발 및 그에 따른 금리인하 자동신청 서비스 인증/전자서명 프로세스 변경 개발<br>
+          <mark>소재지</mark>: 을지로입구<br>
+          <mark>업종</mark>: 금융, 마이데이터<br>
+          <mark>업무 내용</mark>: 공공 마이데이터 이용동의 및 토큰 발급/폐기 API 연동 개발 및 그에 따른 금리인하 자동신청 서비스 인증/전자서명 프로세스 변경 개발<br>
+          <mark>기술스택</mark><br>
+          - TypeScript, React, JavaScript, Java, JSP/Servlet, Jex Framework, Oracle, SVN, Silhouette, Sparrow
 
       - title: 카드 소득공제 점검 서비스
         sub_title: FrontEnd Developer
@@ -66,8 +69,11 @@ content:
         quote: >
           카드 소득공제 점검 서비스 개발
         description: | # this will include new lines to allow paragraphs
-          <br><mark>개요</mark><br>
-          마이데이터 카드 API 기반의 체크/신용카드의 국내외 승인내역을 업데이트 및 집계하여 소득공제 점검 서비스를 개발<br>
+          <mark>소재지</mark>: 을지로입구<br>
+          <mark>업종</mark>: 금융, 마이데이터<br>
+          <mark>업무 내용</mark>: 마이데이터 카드 API 기반의 체크/신용카드의 국내외 승인내역을 업데이트 및 집계하여 소득공제 점검 서비스를 개발<br>
+          <mark>기술스택</mark><br>
+          - TypeScript, React, JavaScript, Java, JSP/Servlet, Jex Framework, Oracle, SVN, Silhouette, Sparrow
 
       - title: 금리인하 자동신청 신규 서비스 개발
         sub_title: FrontEnd Developer
@@ -75,9 +81,12 @@ content:
         quote: >
           금리인하 자동신청 서비스 개발
         description: | # this will include new lines to allow paragraphs
-          <br><mark>개요</mark><br>
-          신정원 및 마이데이터 정보제공자 여신기관과의 연동을 통한 금리인하 자동신청 서비스 개발<br>
+          <mark>소재지</mark>: 을지로입구<br>
+          <mark>업종</mark>: 금융, 마이데이터<br>
+          <mark>업무 내용</mark>: 신정원 및 마이데이터 정보제공자 여신기관과의 연동을 통한 금리인하 자동신청 서비스 개발<br>
           신규 API 연동 개발 및 신규 서비스 개발 <br>
+          <mark>기술스택</mark><br>
+          - TypeScript, React, JavaScript, Java, JSP/Servlet, Jex Framework, Oracle, SVN, Silhouette, Sparrow
 
       - title: 공공 마이데이터 전자서명 개발
         sub_title: FrontEnd Developer
@@ -85,9 +94,12 @@ content:
         quote: >
           공공 마이데이터 전자서명 인증 수단 추가 및 프로세스 변경
         description: | # this will include new lines to allow paragraphs
-          <br><mark>개요</mark><br>
-          공공 마이데이터 서비스 이용시 사설 인증수단(네이버, 토스)을 통한 전자서명 인증 프로세스 추가 및 변경 서비스 개발<br>
+          <mark>소재지</mark>: 을지로입구<br>
+          <mark>업종</mark>: 금융, 마이데이터<br>
+          <mark>업무 내용</mark>: 공공 마이데이터 서비스 이용시 사설 인증수단(네이버, 토스)을 통한 전자서명 인증 프로세스 추가 및 변경 서비스 개발<br>
           대외기관과의 연동 개발을 원활히 수행 및 적극적인 소통으로 문제를 해결 <br>
+          <mark>기술스택</mark><br>
+          - JavaScript, Java, JSP/Servlet, Jex Framework, Oracle, SVN, Silhouette, Sparrow
 
       - title: 월별 카드 승인/청구 내역
         sub_title: FrontEnd Developer
@@ -95,8 +107,11 @@ content:
         quote: >
           월별 카드 승인/청구 내역 조회 및 관리 시스템 개발
         description: | # this will include new lines to allow paragraphs
-          <br><mark>개요</mark><br>
-          마이데이터 기반의 신용카드, 체크카드의 국내/해외 카드 승인 내역 및 청구 내역을 조회하고 관리하는 서비스 개발 프로젝트 리딩<br>
+          <mark>소재지</mark>: 을지로입구<br>
+          <mark>업종</mark>: 금융, 마이데이터<br>
+          <mark>업무 내용</mark>: 마이데이터 기반의 신용카드, 체크카드의 국내/해외 카드 승인 내역 및 청구 내역을 조회하고 관리하는 서비스 개발 프로젝트 리딩<br>
+          <mark>기술스택</mark><br>
+          - JavaScript, Java, JSP/Servlet, Jex Framework, Oracle, SVN, Silhouette, Sparrow
 
       - title: 코리아세븐 택배단말기 시스템 구축
         sub_title: PM
@@ -104,32 +119,35 @@ content:
         quote: >
           택배단말기 시스템 구축 및 사업관리
         description: | # this will include new lines to allow paragraphs
-          <br><mark>개요</mark><br>
-          편의점 택배단말기 시스템 구축 프로젝트 리딩<br>
+          <mark>소재지</mark>: 강동<br>
+          <mark>업종</mark>: 유통<br>
+          <mark>업무 내용</mark>: 편의점 택배단말기 시스템 구축 프로젝트 리딩<br>
           아키텍쳐 설계, 고객과 업무 협의, 투입 인력 관리, 스케줄 및 리스크 관리 <br>
 
       - title: 아울렛 영업관리 시스템 리뉴얼
-        sub_title: PMO, Application Architect, Senior BackEnd Developer
+        sub_title: PMO, Application Architect, Senior Front/BackEnd Developer
         caption: 2024.04 ~ 2025.01
         quote: >
           영업관리 시스템 재구축 및 관리
         description: | # this will include new lines to allow paragraphs
-          <br><mark>개요</mark><br>
-          아울렛 버전의 BackOffice 및 POS 시스템의 AA 역할 수행 <br>
-          하드웨어, 서버 등 전반적인 인프라 관리 및 영업관리 기능 개발 수행 <br> 
-          <br><mark>기술스택</mark><br>
+          <mark>소재지</mark>: 가산디지털단지<br>
+          <mark>업종</mark>: 유통<br>
+          <mark>업무 내용</mark>: 아울렛 버전의 BackOffice 및 POS 시스템 구축에서의 AA 역할 수행 <br>
+          하드웨어, 서버 등 전반적인 인프라 관리 및 그리드, 팝업 등 공통 기능 개발 수행 <br> 
+          <mark>기술스택</mark><br>
           - Java, JSP/Servlet, AxBoot, MSSQL, Git, SVN, Jenkins, Azure
           
       - title: BGF Global Back Office/POS System
-        sub_title: PMO, Application Architect, Senior BackEnd Developer
+        sub_title: PMO, Application Architect, Senior Front/BackEnd Developer
         caption: 2023.08 ~ 2024.03
         quote: >
           BGF글로벌 백 오피스 시스템 운영 및 관리
         description: | # this will include new lines to allow paragraphs
-          <br><mark>개요</mark><br>
-          BGF글로벌 3개 국가의 BackOffice 및 POS 시스템의 AA 및 PMO 역할을 수행했습니다. <br>
+          <mark>소재지</mark>: 선릉<br>
+          <mark>업종</mark>: 유통<br>
+          <mark>업무 내용</mark>: BGF글로벌 3개 국가의 BackOffice 및 POS 시스템의 AA 및 PMO 역할을 수행했습니다. <br>
           공통 기술 지원을 서포트 했습니다. <br>
-          <br><mark>기술스택</mark><br>
+          <mark>기술스택</mark><br>
           - Java, JSP/Servlet, AxBoot, MSSQL, Git, SVN, AWS E2C, AWS S3
           
   - title: Projects(Japan)
@@ -225,7 +243,7 @@ content:
     content:
       - layout: left
         title: 아이엠뱅크
-        sub_title: Senior Full Stack Developer
+        sub_title: Senior Front/BackEnd Developer
         caption: 2025.07 ~ Present
         quote: >
           시스템 개발 및 운영
@@ -235,7 +253,7 @@ content:
           MYDATA 정부 과제 및 신규 서비스 개발. <br>
 
       - title: 한국후지쯔(주)
-        sub_title: PMO, Application Architect, Senior BackEnd Developer
+        sub_title: PMO, Application Architect, Senior Front/BackEnd Developer
         caption: 2023.08 ~ 2025.06
         quote: >
           시스템 개발 및 운영.
@@ -254,7 +272,7 @@ content:
     content:
       - layout: left
         title: (주)브릿지
-        sub_title: Android App Developer, BackEnd Developer
+        sub_title: Android App Developer, Front/BackEnd Developer
         caption: 2018.12 ~ 2023.03
         quote: >
           시스템 개발 및 운영.
@@ -265,7 +283,7 @@ content:
           또한, Java 이외의 새로운 역량을 발전시키고자 안드로이드 앱 개발에 도전하여 Kotlin 및 Coroutine 과 같은 기술 역량을 배울 수 있었습니다.
 
       - title: (주)Nuvo Cyber Business
-        sub_title: BackEnd Developer
+        sub_title: Front/BackEnd Developer
         caption: 2016.07 ~ 2018.11
         quote: >
           시스템 개발 및 운영유지보수.
@@ -286,9 +304,9 @@ content:
       - title: 기타
         description: |
           - <mark>IDE</mark> : IntelliJ, Eclipse, Android Studio, VsCode, IBM WebSphere Studio Application Developer, Embarcadero RAD Studio
-          - <mark>형상관리</mark> : AWS, Jenkins, Git, Github, SVN, SourceTree
+          - <mark>형상관리</mark> : AWS, Jenkins, Git, Github, SVN, SourceTree, Silhouette
           - <mark>협업툴</mark> : Jira, Confluence, Teams, Slack, Dooray, Flow, Redmine
-          - <mark>기타</mark> : Jex, Node.js, Jsp, Spring , Jquery, HTML/CSS, Dia, Struts2, JPA, Dagger, Hilt, DataBinding, Coroutine, Appium, AxBoot
+          - <mark>기타</mark> : Jex, Node.js, Jsp, Spring , Jquery, HTML/CSS, Dia, Struts2, JPA, Dagger, Hilt, DataBinding, Coroutine, Appium, AxBoot, Sparrow
 
   - title: Education # Title for the section
     layout: list # Type of content section (list/text)

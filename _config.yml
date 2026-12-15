@@ -176,7 +176,7 @@ content:
           주택, 빌딩 유통 견적 시스템 고도화 및 운영 유지보수
         description: | # this will include new lines to allow paragraphs
           <mark>소속/소재지</mark>: (주)브릿지/카치도키<br>
-          <mark>업종</mark>: 유통업<br>
+          <mark>업종</mark>: 유통<br>
           <mark>업무 내용</mark>: 건축 시공에 필요한 자재에 대해 재고 관리 및 발주 그리고 가견적 기능을 제공하는 시스템의 고도화 프로젝트.
           신규 기능 추가 및 기능 개선 및 유지보수를 담당.<br>
           <br><mark>기술 스택</mark><br>

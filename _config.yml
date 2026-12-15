@@ -57,7 +57,7 @@ content:
         quote: >
           금리인하 자동신청 공공 마이데이터 연동 개발
         description: | # this will include new lines to allow paragraphs
-          <mark>소재지</mark>: 을지로입구<br>
+          <mark>소속/소재지</mark>: iM뱅크/을지로<br>
           <mark>업종</mark>: 금융, 마이데이터<br>
           <mark>업무 내용</mark>: 공공 마이데이터 이용동의 및 토큰 발급/폐기 API 연동 개발 및 그에 따른 금리인하 자동신청 서비스 인증/전자서명 프로세스 변경 개발<br>
           <mark>기술스택</mark><br>
@@ -69,7 +69,7 @@ content:
         quote: >
           카드 소득공제 점검 서비스 개발
         description: | # this will include new lines to allow paragraphs
-          <mark>소재지</mark>: 을지로입구<br>
+          <mark>소속/소재지</mark>: iM뱅크/을지로<br>
           <mark>업종</mark>: 금융, 마이데이터<br>
           <mark>업무 내용</mark>: 마이데이터 카드 API 기반의 체크/신용카드의 국내외 승인내역을 업데이트 및 집계하여 소득공제 점검 서비스를 개발<br>
           <mark>기술스택</mark><br>
@@ -81,7 +81,7 @@ content:
         quote: >
           금리인하 자동신청 서비스 개발
         description: | # this will include new lines to allow paragraphs
-          <mark>소재지</mark>: 을지로입구<br>
+          <mark>소속/소재지</mark>: iM뱅크/을지로<br>
           <mark>업종</mark>: 금융, 마이데이터<br>
           <mark>업무 내용</mark>: 신정원 및 마이데이터 정보제공자 여신기관과의 연동을 통한 금리인하 자동신청 서비스 개발<br>
           신규 API 연동 개발 및 신규 서비스 개발 <br>
@@ -94,7 +94,7 @@ content:
         quote: >
           공공 마이데이터 전자서명 인증 수단 추가 및 프로세스 변경
         description: | # this will include new lines to allow paragraphs
-          <mark>소재지</mark>: 을지로입구<br>
+          <mark>소속/소재지</mark>: iM뱅크/을지로<br>
           <mark>업종</mark>: 금융, 마이데이터<br>
           <mark>업무 내용</mark>: 공공 마이데이터 서비스 이용시 사설 인증수단(네이버, 토스)을 통한 전자서명 인증 프로세스 추가 및 변경 서비스 개발<br>
           대외기관과의 연동 개발을 원활히 수행 및 적극적인 소통으로 문제를 해결 <br>
@@ -107,7 +107,7 @@ content:
         quote: >
           월별 카드 승인/청구 내역 조회 및 관리 시스템 개발
         description: | # this will include new lines to allow paragraphs
-          <mark>소재지</mark>: 을지로입구<br>
+          <mark>소속</mark>: iM뱅크/을지로<br>
           <mark>업종</mark>: 금융, 마이데이터<br>
           <mark>업무 내용</mark>: 마이데이터 기반의 신용카드, 체크카드의 국내/해외 카드 승인 내역 및 청구 내역을 조회하고 관리하는 서비스 개발 프로젝트 리딩<br>
           <mark>기술스택</mark><br>
@@ -119,7 +119,7 @@ content:
         quote: >
           택배단말기 시스템 구축 및 사업관리
         description: | # this will include new lines to allow paragraphs
-          <mark>소재지</mark>: 강동<br>
+          <mark>소속/소재지</mark>: 한국후지쯔/강동<br>
           <mark>업종</mark>: 유통<br>
           <mark>업무 내용</mark>: 편의점 택배단말기 시스템 구축 프로젝트 리딩<br>
           아키텍쳐 설계, 고객과 업무 협의, 투입 인력 관리, 스케줄 및 리스크 관리 <br>
@@ -130,7 +130,7 @@ content:
         quote: >
           영업관리 시스템 재구축 및 관리
         description: | # this will include new lines to allow paragraphs
-          <mark>소재지</mark>: 가산디지털단지<br>
+          <mark>소속/소재지</mark>: 한국후지쯔(주)/가산디지털단지<br>
           <mark>업종</mark>: 유통<br>
           <mark>업무 내용</mark>: 아울렛 버전의 BackOffice 및 POS 시스템 구축에서의 AA 역할 수행 <br>
           하드웨어, 서버 등 전반적인 인프라 관리 및 그리드, 팝업 등 공통 기능 개발 수행 <br> 
@@ -143,7 +143,7 @@ content:
         quote: >
           BGF글로벌 백 오피스 시스템 운영 및 관리
         description: | # this will include new lines to allow paragraphs
-          <mark>소재지</mark>: 선릉<br>
+          <mark>소속/소재지</mark>: 한국후지쯔(주)/광화문<br>
           <mark>업종</mark>: 유통<br>
           <mark>업무 내용</mark>: BGF글로벌 3개 국가의 BackOffice 및 POS 시스템의 AA 및 PMO 역할을 수행했습니다. <br>
           공통 기술 지원을 서포트 했습니다. <br>
@@ -160,7 +160,7 @@ content:
         quote: >
           글로벌 기업 Sony사의 Android 플랫폼 탑재 Smart Tv App 개발 및 유지보수
         description: | # this will include new lines to allow paragraphs
-          <mark>소재지</mark>: 도쿄 오오사키<br>
+          <mark>소속/소재지</mark>: (주)브릿지/오오사키<br>
           <mark>업종</mark>: 통신업<br>
           <mark>업무 내용</mark>: Sony Android Smart Tv에 내장되는 Tv 관련 앱 개발 프로젝트.<br>
           MVC 디자인 패턴의 기존 Java 코드를 MVVM 디자인 패턴의 Kotlin 코드로 마이그레이션 하여 신규 개발.
@@ -175,7 +175,7 @@ content:
         quote: >
           주택, 빌딩 유통 견적 시스템 고도화 및 운영 유지보수
         description: | # this will include new lines to allow paragraphs
-          <mark>소재지</mark>: 도쿄 카치도키<br>
+          <mark>소속/소재지</mark>: (주)브릿지/카치도키<br>
           <mark>업종</mark>: 유통업<br>
           <mark>업무 내용</mark>: 건축 시공에 필요한 자재에 대해 재고 관리 및 발주 그리고 가견적 기능을 제공하는 시스템의 고도화 프로젝트.
           신규 기능 추가 및 기능 개선 및 유지보수를 담당.<br>
@@ -189,7 +189,7 @@ content:
         quote: >
           도쿄 전력 신규 시스템 개발
         description: | # this will include new lines to allow paragraphs
-          <mark>소재지</mark>: 도쿄 몬젠나카쵸<br>
+          <mark>소속/소재지</mark>: (주)브릿지/몬젠나카쵸<br>
           <mark>업종</mark>: 전력<br>
           <mark>업무 내용</mark>: 민영 전력 회사와의 전력 중개 서비스를 제공하는 시스템의 신규 개발 프로젝트.
           전력 사용 개시, 중지, 암페어 번경 기능의 설계, 개발을 담당.<br>
@@ -203,7 +203,7 @@ content:
         quote: >
           일본 생명의 401K 연금 서비스 시스템 고도화 및 운영
         description: | # this will include new lines to allow paragraphs
-          <mark>소재지</mark>: 도쿄 카마타<br>
+          <mark>소속/소재지</mark>: (주)Nuvo Cyber Business/카마타<br>
           <mark>업종</mark>: 연금<br>
           <mark>업무 내용</mark>: 일본의 대표적 연금 서비스 중 하나인 401K를 제공하는 일본 생명의 시스템 고도화 프로젝트.
           신규 기능 추가 및 기능 개선, 운영 유지 보수를 담당.<br>
@@ -217,7 +217,7 @@ content:
         quote: >
           일본 생명의 보험 상품 판매 및 공제액 산정 시스템 개발
         description: | # this will include new lines to allow paragraphs
-          <mark>소재지</mark>: 도쿄 카와사키<br>
+          <mark>소속/소재지</mark>: (주)Nuvo Cyber Business/카와사키<br>
           <mark>업종</mark>: 보험<br>
           <mark>업무 내용</mark>: 일본 생명에서 판매하는 보험의 여러 상품을 비교 분석하고 공제액을 산정해 볼 수 있는 시스템의 개발 프로젝트.
           상품 소개, 각 상품의 조건에 맞는 공제액 산출 기능의 설계 및 개발을 담당.<br>     
@@ -231,7 +231,7 @@ content:
         quote: >
           MIZUHO 은행의 무역,외환 시스템 개발
         description: | # this will include new lines to allow paragraphs
-          <mark>소재지</mark>: 도쿄 도쿄/시나가와 시사이드<br>
+          <mark>소속/소재지</mark>: (주)Nuvo Cyber Business/시나가와 시사이드<br>
           <mark>업종</mark>: 금융<br>
           <mark>업무 내용</mark>: 일본 3대 은행인 MIZUHO은행의 무역 외환 시스템 개발 프로젝트.
           수출 및 수입을 위한 어음 발행, 상품 선적서 작성, 해외 은행과의 거래 계약, 대금 결제 기능의 개발 및 통합테스트를 담당.<br>
@@ -242,7 +242,7 @@ content:
     layout: list # Type of content section (list/text)
     content:
       - layout: left
-        title: 아이엠뱅크
+        title: iM뱅크
         sub_title: Senior Front/BackEnd Developer
         caption: 2025.07 ~ Present
         quote: >

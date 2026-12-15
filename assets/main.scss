@@ -19,6 +19,15 @@
   float: none;
 }
 
+.profile-img {
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
 .profile-info-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -44,8 +53,8 @@
   align-items: flex-start;
   gap: 0.45rem;
   margin: 0.2rem 0;
-  font-size: 1.2rem;
-  line-height: 1.6;
+  font-size: 1.6rem;
+  line-height: 1.5;
 }
 
 .resume-detail-label {
@@ -70,5 +79,11 @@
 
   .resume-detail-row {
     gap: 0.35rem;
+    font-size: 1.4rem;
+  }
+
+  .profile-img {
+    width: 220px;
+    height: 220px;
   }
 }

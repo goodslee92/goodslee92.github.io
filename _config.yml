@@ -28,15 +28,28 @@ instagram_username: jh._.zzzz
 # about_title: About Me
 about_profile_image: images/profile.jpg
 about_content: | # this will include new lines to allow paragraphs
-  안녕하세요. 웹/앱 개발 및 프로젝트 관리 경험이 풍부한 10년차 개발자 이재화입니다. <br>
-  <mark>생년월일</mark>: 1992-11-20 <br>
-  <mark>연락처</mark>: 010-3021-4520 <br>
-  <mark>주소</mark>: 서울시 구로구 경인로 67길 51 <br>
-  <mark>경력</mark>: <span id="career-duration">계산 중...</span>
-  
+  <div class="profile-info-grid">
+    <div class="profile-info-card">
+      <div class="profile-info-label">생년월일</div>
+      <div>1992-11-20</div>
+    </div>
+    <div class="profile-info-card">
+      <div class="profile-info-label">연락처</div>
+      <div><a href="tel:01030214520">010-3021-4520</a></div>
+    </div>
+    <div class="profile-info-card">
+      <div class="profile-info-label">주소</div>
+      <div>서울시 구로구 경인로 67길 51</div>
+    </div>
+    <div class="profile-info-card">
+      <div class="profile-info-label">경력</div>
+      <div><span id="career-duration">계산 중...</span></div>
+    </div>
+  </div>
+  안녕하세요. 웹/앱 개발 및 프로젝트 관리 경험이 풍부한 10년차 개발자 이재화입니다.
   웹 시스템 개발 및 안드로이드 앱 개발, 운영 경험을 가진 Application Architect이자, 사업 및 프로젝트 관리 경험이 풍부한 PMO입니다.
-  다양한 회사에서 팀워크와 리더십 역량을 강화해왔으며, 특히 일본 도쿄에서 7년간 금융, 보험, 연금, 전력, 통신, 유통 분야 등 다양한 산업에서 글로벌 경험을 쌓으며 새로운 기술과 트렌드에 도전했습니다. 
-  국내에서는 유통 솔루션 기반의 SI 및 SM 프로젝트를 통해 폭넓은 시스템 운영 및 유지보수 역량을 발전시켰으며 현재는 시중은행에서 스마트뱅킹 및 인터넷뱅킹 시스템 운영과 MYDATA 정부 과제와 신규 서비스 개발을 담당하고 있습니다 <br>
+  일본 도쿄에서 약 7년간 금융(은행/보험/연금), 전력, 통신, 유통 등 다양한 산업 분야에서 글로벌 경험을 쌓으며 새로운 기술과 트렌드에 도전했습니다. 
+  국내에서는 유통 솔루션 기반의 SI 및 SM 프로젝트를 통해 폭넓은 시스템 개발 및 운영 역량을 발전시켰으며, 현재는 시중은행에서 스마트뱅킹 및 인터넷뱅킹 시스템 운영과 MYDATA 정부 과제 대응과 신규 서비스 개발을 담당하고 있습니다 <br>
   저의 주요 기술 스택은 <mark>Java, JavaScript, TypeScript, React</mark> 그리고 <mark>새로운 기술에 대해 끊임없이 탐구하고 도전하는 정신</mark> 입니다.
   <br>
 content:

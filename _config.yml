@@ -53,13 +53,44 @@ about_content: | # this will include new lines to allow paragraphs
   저의 주요 기술 스택은 <mark>Java, JavaScript, TypeScript, React</mark> 이며, 강점은 <mark>새로운 기술에 대해 끊임없이 탐구하고 도전하는 정신</mark> 입니다.
   <br>
 content:
-  - title: 세부 경력기술서
-    layout: text
-    content: |
-      <p style="text-align: center;">
-        <a href="downloads/세부_경력기술서_이재화.pdf" download>📄 경력기술서 다운로드</a>
-      </p>
-      
+  - title: Experience(Korea) # Title for the section
+    layout: list # Type of content section (list/text)
+    content:
+      - layout: left
+        title: iM뱅크
+        sub_title: Senior Front/BackEnd Developer
+        caption: 2025.07 ~ Present
+        description: | # this will include new lines to allow paragraphs
+          <div class="resume-detail-row"><strong class="resume-detail-label">소재지</strong><div class="resume-detail-value">서울 중구</div></div>
+          <div class="resume-detail-row"><strong class="resume-detail-label">경험</strong><div class="resume-detail-value">스마트뱅킹/인터넷뱅킹/e-Biz 관리자 시스템 개발 및 운영. <br>
+          MYDATA 정부 과제 대응 및 신규 서비스 개발.</div></div>
+      - title: 한국후지쯔(주)
+        sub_title: PMO, Application Architect, Senior Front/BackEnd Developer
+        caption: 2023.08 ~ 2025.06
+        description: | # this will include new lines to allow paragraphs
+          <div class="resume-detail-row"><strong class="resume-detail-label">소재지</strong><div class="resume-detail-value">서울 종로구</div></div>
+          <div class="resume-detail-row"><strong class="resume-detail-label">경험</strong><div class="resume-detail-value">신규 고객사 RFP 분석 및 제안 작업을 통한 프로젝트 수주와 추진. <br>
+          전반적인 서버세팅 (CI/CD,WebWas,Db,방화벽,네트워크,배포환경 등). <br>
+          투입인력 및 공수견적과 리스크 관리. <br>
+          WBS 및 개발진척 관리.</div></div>
+  - title: Experience(Japan) # Title for the section
+    layout: list # Type of content section (list/text)
+    content:
+      - layout: left
+        title: (주)브릿지
+        sub_title: Android App Developer, Front/BackEnd Developer
+        caption: 2018.12 ~ 2023.03
+        description: | # this will include new lines to allow paragraphs
+          <div class="resume-detail-row"><strong class="resume-detail-label">소재지</strong><div class="resume-detail-value">일본 도쿄</div></div>
+          <div class="resume-detail-row"><strong class="resume-detail-label">경험</strong><div class="resume-detail-value">히타치, NTT, 후지소프트 등의 글로벌 대기업의 업무 프로세스 및 협업 능력을 배웠으며, 서브리더로써의 멤버 관리 경험을 익혔습니다.<br>
+          또한, Java 이외의 새로운 역량을 발전시키고자 안드로이드 앱 개발에 도전하여 Kotlin 및 Coroutine 과 같은 기술 역량을 배울 수 있었습니다.</div></div>
+      - title: (주)Nuvo Cyber Business
+        sub_title: Front/BackEnd Developer
+        caption: 2016.07 ~ 2018.11
+        description: | # this will include new lines to allow paragraphs
+          <div class="resume-detail-row"><strong class="resume-detail-label">소재지</strong><div class="resume-detail-value">일본 도쿄</div></div>
+          <div class="resume-detail-row"><strong class="resume-detail-label">경험</strong><div class="resume-detail-value">일본 기업에 신입 사원으로 입사 후, 현업에서 개발 능력과 외국어 능력을 병행하여 발전시켰습니다. <br>
+          3년차가 되던 해에 4명의 멤버로 구성된 팀을 이끌어 프로젝트를 성황리에 마감할 수 있도록 리드하였습니다.</div></div>
   - title: Projects(Korea) # Title for the section
     layout: list # Type of content section (list/text)
     content:
@@ -191,44 +222,6 @@ content:
           <div class="resume-detail-row"><strong class="resume-detail-label">업무 내용</strong><div class="resume-detail-value">MIZUHO은행의 수출입, 외환 시스템 개발 프로젝트.
           수출 및 수입을 위한 어음 발행, 상품 선적서 작성, 해외 은행과의 거래 계약, 대금 결제 기능의 개발 및 통합테스트를 담당.</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">기술스택</strong><div class="resume-detail-value">Java, Hitachi HIRDB, DJunit, Svn, Redmine</div></div>
-  - title: Experience(Korea) # Title for the section
-    layout: list # Type of content section (list/text)
-    content:
-      - layout: left
-        title: iM뱅크
-        sub_title: Senior Front/BackEnd Developer
-        caption: 2025.07 ~ Present
-        description: | # this will include new lines to allow paragraphs
-          <div class="resume-detail-row"><strong class="resume-detail-label">소재지</strong><div class="resume-detail-value">서울 중구</div></div>
-          <div class="resume-detail-row"><strong class="resume-detail-label">경험</strong><div class="resume-detail-value">스마트뱅킹/인터넷뱅킹/e-Biz 관리자 시스템 개발 및 운영. <br>
-          MYDATA 정부 과제 대응 및 신규 서비스 개발.</div></div>
-      - title: 한국후지쯔(주)
-        sub_title: PMO, Application Architect, Senior Front/BackEnd Developer
-        caption: 2023.08 ~ 2025.06
-        description: | # this will include new lines to allow paragraphs
-          <div class="resume-detail-row"><strong class="resume-detail-label">소재지</strong><div class="resume-detail-value">서울 종로구</div></div>
-          <div class="resume-detail-row"><strong class="resume-detail-label">경험</strong><div class="resume-detail-value">신규 고객사 RFP 분석 및 제안 작업을 통한 프로젝트 수주와 추진. <br>
-          전반적인 서버세팅 (CI/CD,WebWas,Db,방화벽,네트워크,배포환경 등). <br>
-          투입인력 및 공수견적과 리스크 관리. <br>
-          WBS 및 개발진척 관리.</div></div>
-  - title: Experience(Japan) # Title for the section
-    layout: list # Type of content section (list/text)
-    content:
-      - layout: left
-        title: (주)브릿지
-        sub_title: Android App Developer, Front/BackEnd Developer
-        caption: 2018.12 ~ 2023.03
-        description: | # this will include new lines to allow paragraphs
-          <div class="resume-detail-row"><strong class="resume-detail-label">소재지</strong><div class="resume-detail-value">일본 도쿄</div></div>
-          <div class="resume-detail-row"><strong class="resume-detail-label">경험</strong><div class="resume-detail-value">히타치, NTT, 후지소프트 등의 글로벌 대기업의 업무 프로세스 및 협업 능력을 배웠으며, 서브리더로써의 멤버 관리 경험을 익혔습니다.<br>
-          또한, Java 이외의 새로운 역량을 발전시키고자 안드로이드 앱 개발에 도전하여 Kotlin 및 Coroutine 과 같은 기술 역량을 배울 수 있었습니다.</div></div>
-      - title: (주)Nuvo Cyber Business
-        sub_title: Front/BackEnd Developer
-        caption: 2016.07 ~ 2018.11
-        description: | # this will include new lines to allow paragraphs
-          <div class="resume-detail-row"><strong class="resume-detail-label">소재지</strong><div class="resume-detail-value">일본 도쿄</div></div>
-          <div class="resume-detail-row"><strong class="resume-detail-label">경험</strong><div class="resume-detail-value">일본 기업에 신입 사원으로 입사 후, 현업에서 개발 능력과 외국어 능력을 병행하여 발전시켰습니다. <br>
-          3년차가 되던 해에 4명의 멤버로 구성된 팀을 이끌어 프로젝트를 성황리에 마감할 수 있도록 리드하였습니다.</div></div>
   - title: Skills # Title for the section
     layout: list # Type of content section (list/text)
     content:
@@ -271,6 +264,14 @@ content:
           - 드라이브 <br>
           - 당구 <br>
           - 클레이 사격
+
+  - title: 세부 경력기술서
+    layout: text
+    content: |
+      <p style="text-align: center;">
+        <a href="downloads/세부_경력기술서_이재화.pdf" download>📄 경력기술서 다운로드</a>
+      </p>
+      
 
 # Footer
 footer_show_references: false

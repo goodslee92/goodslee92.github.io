@@ -4,6 +4,21 @@
 
 @import 'modern-resume-theme';
 
+.intro-container .row.clearfix {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.intro-container .row.clearfix::before,
+.intro-container .row.clearfix::after {
+  display: none;
+}
+
+.intro-container .row.clearfix > [class*='col-'] {
+  float: none;
+}
+
 .profile-info-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

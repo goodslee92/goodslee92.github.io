@@ -67,8 +67,6 @@ content:
       - title: 금리인하 자동신청<br>공공마이데이터 연동
         sub_title: FrontEnd Developer
         caption: 2026.09 ~ Present
-        quote: >
-          금리인하 자동신청 공공 마이데이터 연동 개발
         description: | # this will include new lines to allow paragraphs
           <div class="resume-detail-row"><strong class="resume-detail-label">소속/소재지</strong><div class="resume-detail-value">iM뱅크/을지로</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업종</strong><div class="resume-detail-value">금융, 마이데이터</div></div>
@@ -77,8 +75,6 @@ content:
       - title: 카드 소득공제 점검<br>서비스 신규 개발
         sub_title: FrontEnd Developer
         caption: 2026.09 ~ 2026.10
-        quote: >
-          카드 소득공제 점검 서비스 개발
         description: | # this will include new lines to allow paragraphs
           <div class="resume-detail-row"><strong class="resume-detail-label">소속/소재지</strong><div class="resume-detail-value">iM뱅크/을지로</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업종</strong><div class="resume-detail-value">금융, 마이데이터</div></div>
@@ -87,8 +83,6 @@ content:
       - title: 금리인하 자동신청<br>신규 서비스 개발
         sub_title: FrontEnd Developer
         caption: 2026.07 ~ 2026.09
-        quote: >
-          금리인하 자동신청 서비스 개발
         description: | # this will include new lines to allow paragraphs
           <div class="resume-detail-row"><strong class="resume-detail-label">소속/소재지</strong><div class="resume-detail-value">iM뱅크/을지로</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업종</strong><div class="resume-detail-value">금융, 마이데이터</div></div>
@@ -98,8 +92,6 @@ content:
       - title: 공공 마이데이터<br>전자서명 개발
         sub_title: FrontEnd Developer
         caption: 2026.03 ~ 2026.06
-        quote: >
-          공공 마이데이터 전자서명 인증 수단 추가 및 프로세스 변경
         description: | # this will include new lines to allow paragraphs
           <div class="resume-detail-row"><strong class="resume-detail-label">소속/소재지</strong><div class="resume-detail-value">iM뱅크/을지로</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업종</strong><div class="resume-detail-value">금융, 마이데이터</div></div>
@@ -109,8 +101,6 @@ content:
       - title: 월별 카드 승인/청구 내역<br>서비스 신규 개발
         sub_title: FrontEnd Developer
         caption: 2025.07 ~ 2026.02
-        quote: >
-          월별 카드 승인/청구 내역 조회 및 관리 시스템 개발
         description: | # this will include new lines to allow paragraphs
           <div class="resume-detail-row"><strong class="resume-detail-label">소속</strong><div class="resume-detail-value">iM뱅크/을지로</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업종</strong><div class="resume-detail-value">금융, 마이데이터</div></div>
@@ -119,8 +109,6 @@ content:
       - title: 코리아세븐 택배단말기 시스템 구축
         sub_title: PM
         caption: 2025.02 ~ 2025.06
-        quote: >
-          택배단말기 시스템 구축 및 사업관리
         description: | # this will include new lines to allow paragraphs
           <div class="resume-detail-row"><strong class="resume-detail-label">소속/소재지</strong><div class="resume-detail-value">한국후지쯔(주)/강동</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업종</strong><div class="resume-detail-value">유통</div></div>
@@ -129,8 +117,6 @@ content:
       - title: 아울렛 영업관리<br>시스템 리뉴얼
         sub_title: PMO, Application Architect, Senior Front/BackEnd Developer
         caption: 2024.04 ~ 2025.01
-        quote: >
-          영업관리 시스템 재구축 및 관리
         description: | # this will include new lines to allow paragraphs
           <div class="resume-detail-row"><strong class="resume-detail-label">소속/소재지</strong><div class="resume-detail-value">한국후지쯔(주)/가산디지털단지</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업종</strong><div class="resume-detail-value">유통</div></div>
@@ -140,8 +126,6 @@ content:
       - title: BGF Global Back Office/POS System
         sub_title: PMO, Application Architect, Senior Front/BackEnd Developer
         caption: 2023.08 ~ 2024.03
-        quote: >
-          BGF글로벌 백 오피스 시스템 운영 및 관리
         description: | # this will include new lines to allow paragraphs
           <div class="resume-detail-row"><strong class="resume-detail-label">소속/소재지</strong><div class="resume-detail-value">한국후지쯔(주)/광화문</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업종</strong><div class="resume-detail-value">유통</div></div>
@@ -155,8 +139,6 @@ content:
         title: Sony Android Smart Tv App 개발 및 운영
         sub_title:  Sub Leader, System Engineer
         caption: 2020.07 ~ 2023.03
-        quote: >
-          글로벌 기업 Sony사의 Android 플랫폼 탑재 Smart Tv App 개발 및 운영
         description: | # this will include new lines to allow paragraphs
           <div class="resume-detail-row"><strong class="resume-detail-label">소속/소재지</strong><div class="resume-detail-value">(주)브릿지/오오사키</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업종</strong><div class="resume-detail-value">통신</div></div>
@@ -167,8 +149,6 @@ content:
       - title: 주택, 빌딩 유통 견적<br>시스템 개발 및 운영
         sub_title: System Engineer
         caption: 2019.09 ~ 2020.06
-        quote: >
-          주택, 빌딩 유통 견적 시스템 고도화 및 운영
         description: | # this will include new lines to allow paragraphs
           <div class="resume-detail-row"><strong class="resume-detail-label">소속/소재지</strong><div class="resume-detail-value">(주)브릿지/카치도키</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업종</strong><div class="resume-detail-value">유통</div></div>
@@ -178,8 +158,6 @@ content:
       - title: 전력 스위칭 시스템 개발
         sub_title: System Engineer
         caption: 2018.12 ~ 2019.08
-        quote: >
-          도쿄 전력 신규 시스템 개발
         description: | # this will include new lines to allow paragraphs
           <div class="resume-detail-row"><strong class="resume-detail-label">소속/소재지</strong><div class="resume-detail-value">(주)브릿지/몬젠나카쵸</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업종</strong><div class="resume-detail-value">전력</div></div>
@@ -189,8 +167,6 @@ content:
       - title: 확정 기여 연금 시스템<br>개발 및 운영
         sub_title: System Engineer
         caption: 2018.04 ~ 2018.11
-        quote: >
-          일본 생명의 401K 연금 서비스 시스템 고도화 및 운영
         description: | # this will include new lines to allow paragraphs
           <div class="resume-detail-row"><strong class="resume-detail-label">소속/소재지</strong><div class="resume-detail-value">(주)Nuvo Cyber Business/카마타</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업종</strong><div class="resume-detail-value">연금</div></div>
@@ -200,8 +176,6 @@ content:
       - title: 보험 공제 시스템 개발
         sub_title: System Engineer
         caption: 2017.08 ~ 2018.03
-        quote: >
-          일본 생명의 보험 상품 판매 및 공제액 산정 시스템 개발
         description: | # this will include new lines to allow paragraphs
           <div class="resume-detail-row"><strong class="resume-detail-label">소속/소재지</strong><div class="resume-detail-value">(주)Nuvo Cyber Business/카와사키</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업종</strong><div class="resume-detail-value">보험</div></div>
@@ -211,8 +185,6 @@ content:
       - title: 은행 수출입・외환<br>시스템 개발
         sub_title: System Engineer
         caption: 2016.07 ~ 2017.07
-        quote: >
-          MIZUHO 은행의 수출입, 외환 시스템 개발
         description: | # this will include new lines to allow paragraphs
           <div class="resume-detail-row"><strong class="resume-detail-label">소속/소재지</strong><div class="resume-detail-value">(주)Nuvo Cyber Business/시나가와 시사이드</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업종</strong><div class="resume-detail-value">금융</div></div>
@@ -226,8 +198,6 @@ content:
         title: iM뱅크
         sub_title: Senior Front/BackEnd Developer
         caption: 2025.07 ~ Present
-        quote: >
-          시스템 개발 및 운영
         description: | # this will include new lines to allow paragraphs
           <div class="resume-detail-row"><strong class="resume-detail-label">소재지</strong><div class="resume-detail-value">서울 중구</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">경험</strong><div class="resume-detail-value">스마트뱅킹/인터넷뱅킹/e-Biz 관리자 시스템 개발 및 운영. <br>
@@ -235,11 +205,6 @@ content:
       - title: 한국후지쯔(주)
         sub_title: PMO, Application Architect, Senior Front/BackEnd Developer
         caption: 2023.08 ~ 2025.06
-        quote: >
-          시스템 개발 및 운영.
-          프로젝트 관리 및 멤버 관리.
-          하드웨어, 서버 및 전반적인 인프라 관리.
-          사업추진 관리.
         description: | # this will include new lines to allow paragraphs
           <div class="resume-detail-row"><strong class="resume-detail-label">소재지</strong><div class="resume-detail-value">서울 종로구</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">경험</strong><div class="resume-detail-value">신규 고객사 RFP 분석 및 제안 작업을 통한 프로젝트 수주와 추진. <br>
@@ -253,9 +218,6 @@ content:
         title: (주)브릿지
         sub_title: Android App Developer, Front/BackEnd Developer
         caption: 2018.12 ~ 2023.03
-        quote: >
-          시스템 개발 및 운영.
-          안드로이드 앱 개발 및 운영.
         description: | # this will include new lines to allow paragraphs
           <div class="resume-detail-row"><strong class="resume-detail-label">소재지</strong><div class="resume-detail-value">일본 도쿄</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">경험</strong><div class="resume-detail-value">히타치, NTT, 후지소프트 등의 글로벌 대기업의 업무 프로세스 및 협업 능력을 배웠으며, 서브리더로써의 멤버 관리 경험을 익혔습니다.<br>
@@ -263,8 +225,6 @@ content:
       - title: (주)Nuvo Cyber Business
         sub_title: Front/BackEnd Developer
         caption: 2016.07 ~ 2018.11
-        quote: >
-          시스템 개발 및 운영.
         description: | # this will include new lines to allow paragraphs
           <div class="resume-detail-row"><strong class="resume-detail-label">소재지</strong><div class="resume-detail-value">일본 도쿄</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">경험</strong><div class="resume-detail-value">일본 기업에 신입 사원으로 입사 후, 현업에서 개발 능력과 외국어 능력을 병행하여 발전시켰습니다. <br>

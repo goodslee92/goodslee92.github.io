@@ -24,8 +24,34 @@
   font-size: 1.2rem;
 }
 
+.resume-detail-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.45rem;
+  margin: 0.2rem 0;
+}
+
+.resume-detail-label {
+  flex: 0 0 auto;
+  padding: 0.08em 0.3em;
+  border-radius: 3px;
+  background: #333;
+  color: #fff;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.resume-detail-value {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
 @media (max-width: 575px) {
   .profile-info-grid {
     grid-template-columns: 1fr;
+  }
+
+  .resume-detail-row {
+    gap: 0.35rem;
   }
 }

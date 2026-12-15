@@ -74,7 +74,7 @@ content:
           <div class="resume-detail-row"><strong class="resume-detail-label">업종</strong><div class="resume-detail-value">금융, 마이데이터</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업무 내용</strong><div class="resume-detail-value">공공 마이데이터 이용동의 및 토큰 발급/폐기 API 연동 개발 및 그에 따른 금리인하 자동신청 서비스 인증/전자서명 프로세스 변경 개발</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">기술스택</strong><div class="resume-detail-value">TypeScript, React, JavaScript, Java, JSP/Servlet, Jex Framework, Oracle, SVN, Silhouette, Sparrow</div></div>
-      - title: 카드 소득공제<br>점검 서비스
+      - title: 카드 소득공제 점검<br>서비스 신규 개발
         sub_title: FrontEnd Developer
         caption: 2026.09 ~ 2026.10
         quote: >
@@ -106,7 +106,7 @@ content:
           <div class="resume-detail-row"><strong class="resume-detail-label">업무 내용</strong><div class="resume-detail-value">공공 마이데이터 서비스 이용시 사설 인증수단(네이버, 토스)을 통한 전자서명 인증 프로세스 추가 및 변경 서비스 개발<br>
           대외기관과의 연동 개발 수행</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">기술스택</strong><div class="resume-detail-value">JavaScript, Java, JSP/Servlet, Jex Framework, Oracle, SVN, Silhouette, Sparrow</div></div>
-      - title: 월별 카드 승인/청구 내역
+      - title: 월별 카드 승인/청구 내역<br>서비스 신규 개발
         sub_title: FrontEnd Developer
         caption: 2025.07 ~ 2026.02
         quote: >
@@ -152,28 +152,28 @@ content:
     layout: list
     content:
       - layout : left
-        title: Sony Android Smart Tv App 개발 및 유지보수
+        title: Sony Android Smart Tv App 개발 및 운영
         sub_title:  Sub Leader, System Engineer
         caption: 2020.07 ~ 2023.03
         quote: >
-          글로벌 기업 Sony사의 Android 플랫폼 탑재 Smart Tv App 개발 및 유지보수
+          글로벌 기업 Sony사의 Android 플랫폼 탑재 Smart Tv App 개발 및 운영
         description: | # this will include new lines to allow paragraphs
           <div class="resume-detail-row"><strong class="resume-detail-label">소속/소재지</strong><div class="resume-detail-value">(주)브릿지/오오사키</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업종</strong><div class="resume-detail-value">통신</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업무 내용</strong><div class="resume-detail-value">Sony Android Smart Tv에 내장되는 Tv 관련 앱 개발 프로젝트.<br>
           MVC 디자인 패턴의 기존 Java 코드를 MVVM 디자인 패턴의 Kotlin 코드로 마이그레이션 하여 신규 개발.
-          지상파 및 케이블 Channel Scan 기능, Tv에 대한 전반적인 설정 기능, 시간 지정 또는 채널 지정 녹화 기능의 신규 개발 및 기능 개선, 유지보수를 담당.</div></div>
+          지상파 및 케이블 Channel Scan 기능, Tv에 대한 전반적인 설정 기능, 시간 지정 또는 채널 지정 녹화 기능의 신규 개발 및 기능 개선, 운영을 담당.</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">기술스택</strong><div class="resume-detail-value">Java, Kotlin, Dagger, Hilt, DataBinding, Coroutine, Python, Ruby, ORACLE, Appium<br>Github, Jenkins, AWS, JIRA, Counfluence, SourceTree, Astah, Microsoft Teams</div></div>
       - title: 주택, 빌딩 유통 견적<br>시스템 개발 및 운영
         sub_title: System Engineer
         caption: 2019.09 ~ 2020.06
         quote: >
-          주택, 빌딩 유통 견적 시스템 고도화 및 운영 유지보수
+          주택, 빌딩 유통 견적 시스템 고도화 및 운영
         description: | # this will include new lines to allow paragraphs
           <div class="resume-detail-row"><strong class="resume-detail-label">소속/소재지</strong><div class="resume-detail-value">(주)브릿지/카치도키</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업종</strong><div class="resume-detail-value">유통</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업무 내용</strong><div class="resume-detail-value">건축 시공에 필요한 자재에 대해 재고 관리, 발주, 가견적 기능을 제공하는 시스템의 고도화 프로젝트.
-          신규 기능 추가 및 기능 개선 및 유지보수를 담당.</div></div>
+          신규 기능 추가 및 기능 개선 및 운영을 담당.</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">기술스택</strong><div class="resume-detail-value">Java, Jsp, JavaScript, Swing, Struts2, Oracle, IBM WebSphere Studio, SVN, Jenkins, ServiceNow, SalesForce</div></div>
       - title: 전력 스위칭 시스템 개발
         sub_title: System Engineer
@@ -255,7 +255,7 @@ content:
         caption: 2018.12 ~ 2023.03
         quote: >
           시스템 개발 및 운영.
-          안드로이드 앱 개발 및 운영유지보수.
+          안드로이드 앱 개발 및 운영.
         description: | # this will include new lines to allow paragraphs
           <div class="resume-detail-row"><strong class="resume-detail-label">소재지</strong><div class="resume-detail-value">일본 도쿄</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">경험</strong><div class="resume-detail-value">히타치, NTT, 후지소프트 등의 글로벌 대기업의 업무 프로세스 및 협업 능력을 배웠으며, 서브리더로써의 멤버 관리 경험을 익혔습니다.<br>
@@ -264,7 +264,7 @@ content:
         sub_title: Front/BackEnd Developer
         caption: 2016.07 ~ 2018.11
         quote: >
-          시스템 개발 및 운영유지보수.
+          시스템 개발 및 운영.
         description: | # this will include new lines to allow paragraphs
           <div class="resume-detail-row"><strong class="resume-detail-label">소재지</strong><div class="resume-detail-value">일본 도쿄</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">경험</strong><div class="resume-detail-value">일본 기업에 신입 사원으로 입사 후, 현업에서 개발 능력과 외국어 능력을 병행하여 발전시켰습니다. <br>

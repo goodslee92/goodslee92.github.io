@@ -35,7 +35,7 @@ about_content: | # this will include new lines to allow paragraphs
     </div>
     <div class="profile-info-card">
       <div class="profile-info-label">연락처</div>
-      <div><a href="tel:01030214520">010-3021-4520</a></div>
+      <div>010-3021-4520</div>
     </div>
     <div class="profile-info-card">
       <div class="profile-info-label">주소</div>

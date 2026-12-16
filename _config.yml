@@ -77,7 +77,7 @@ content:
     layout: list # Type of content section (list/text)
     content:
       - layout: left
-        title: (주)브릿지
+        title: (주)Bridge
         sub_title: Android App Developer, Front/BackEnd Developer
         caption: 2018.12 ~ 2023.03
         description: | # this will include new lines to allow paragraphs
@@ -171,7 +171,7 @@ content:
         sub_title:  Sub Leader, System Engineer
         caption: 2020.07 ~ 2023.03
         description: | # this will include new lines to allow paragraphs
-          <div class="resume-detail-row"><strong class="resume-detail-label">소속/소재지</strong><div class="resume-detail-value">(주)브릿지/오오사키</div></div>
+          <div class="resume-detail-row"><strong class="resume-detail-label">소속/소재지</strong><div class="resume-detail-value">(주)Bridge/오오사키</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업종</strong><div class="resume-detail-value">통신</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업무 내용</strong><div class="resume-detail-value">Sony Android Smart Tv에 내장되는 Tv 관련 앱 개발 프로젝트.<br>
           MVC 디자인 패턴의 기존 Java 코드를 MVVM 디자인 패턴의 Kotlin 코드로 마이그레이션 하여 신규 개발.
@@ -181,7 +181,7 @@ content:
         sub_title: System Engineer
         caption: 2019.09 ~ 2020.06
         description: | # this will include new lines to allow paragraphs
-          <div class="resume-detail-row"><strong class="resume-detail-label">소속/소재지</strong><div class="resume-detail-value">(주)브릿지/카치도키</div></div>
+          <div class="resume-detail-row"><strong class="resume-detail-label">소속/소재지</strong><div class="resume-detail-value">(주)Bridge/카치도키</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업종</strong><div class="resume-detail-value">유통</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업무 내용</strong><div class="resume-detail-value">건축 시공에 필요한 자재에 대해 재고 관리, 발주, 가견적 기능을 제공하는 시스템의 고도화 프로젝트.
           신규 기능 추가 및 기능 개선 및 운영을 담당.</div></div>
@@ -190,7 +190,7 @@ content:
         sub_title: System Engineer
         caption: 2018.12 ~ 2019.08
         description: | # this will include new lines to allow paragraphs
-          <div class="resume-detail-row"><strong class="resume-detail-label">소속/소재지</strong><div class="resume-detail-value">(주)브릿지/몬젠나카쵸</div></div>
+          <div class="resume-detail-row"><strong class="resume-detail-label">소속/소재지</strong><div class="resume-detail-value">(주)Bridge/몬젠나카쵸</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업종</strong><div class="resume-detail-value">전력</div></div>
           <div class="resume-detail-row"><strong class="resume-detail-label">업무 내용</strong><div class="resume-detail-value">민영 전력 회사와의 전력 중개 서비스를 제공하는 시스템의 신규 개발 프로젝트.
           전력 사용 개시, 중지, 암페어 번경 기능의 설계, 개발을 담당.</div></div>
